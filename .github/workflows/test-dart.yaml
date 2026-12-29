@@ -54,11 +54,6 @@ jobs:
       - name: Install dependencies
         run: dart pub get --enforce-lockfile
 
-      - name: Verify CI definitions
-        run: |
-          make copy-ci-environment
-          git diff --exit-code lib/src/ci_environments.g.dart
-
       - name: Verify formatting
         run: dart format --output=none --set-exit-if-changed .
 

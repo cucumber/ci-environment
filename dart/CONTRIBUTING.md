@@ -26,3 +26,4 @@ dart pub publish --dry-run
 ## Generated Sources
 
 Run `make copy-ci-environment` after changing `../CiEnvironments.json`.
+This requires [jq](https://jqlang.org/).
