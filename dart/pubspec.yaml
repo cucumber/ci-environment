@@ -1,7 +1,7 @@
 name: cucumber_ci_environment
 description: >-
-  Detects the CI server and build details
-  from environment variables in Dart.
+  CI environment detection for Dart. Detects the CI server and build details
+  from environment variables.
 version: 0.1.0
 homepage: https://github.com/cucumber/ci-environment
 repository: https://github.com/cucumber/ci-environment
