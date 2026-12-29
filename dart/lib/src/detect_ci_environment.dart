@@ -28,8 +28,7 @@ Git? _detectGit(CiEnvironment template, Map<String, String> env) {
   final remote = evaluate(git?.remote, env);
   if (remote == null) return null;
 
-  final head = template.name == 'GitHub Actions' ? _pullRequestHead(env) : null;
-  final revision = head ?? evaluate(git?.revision, env);
+  final revision = _pullRequestHead(env) ?? evaluate(git?.revision, env);
   if (revision == null) return null;
 
   return Git(
