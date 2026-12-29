@@ -1,5 +1,6 @@
 # CiEnvironment
 
+[![test-dart](https://github.com/cucumber/ci-environment/actions/workflows/test-dart.yaml/badge.svg)](https://github.com/cucumber/ci-environment/actions/workflows/test-dart.yaml)
 [![test-java](https://github.com/cucumber/ci-environment/actions/workflows/test-java.yaml/badge.svg)](https://github.com/cucumber/ci-environment/actions/workflows/test-java.yaml)
 [![test-javascript](https://github.com/cucumber/ci-environment/actions/workflows/test-javascript.yaml/badge.svg)](https://github.com/cucumber/ci-environment/actions/workflows/test-javascript.yaml)
 [![test-ruby](https://github.com/cucumber/ci-environment/actions/workflows/test-ruby.yaml/badge.svg)](https://github.com/cucumber/ci-environment/actions/workflows/test-ruby.yaml)
@@ -107,6 +108,24 @@ pip install ci-environment
 >>> import os
 >>> from ci_environment import detect_ci_environment
 >>> ci_environment = detect_ci_environment(os.environ)
+```
+
+### Dart
+
+```shell
+dart pub add cucumber_ci_environment
+```
+
+```dart
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:cucumber_ci_environment/cucumber_ci_environment.dart';
+
+void main() {
+  final ci = detectCiEnvironment(Platform.environment);
+  stdout.writeln(jsonEncode(ci));
+}
 ```
 
 ## Supported CI servers

@@ -1,4 +1,4 @@
-languages = go java javascript python ruby
+languages = dart go java javascript python ruby
 
 .DEFAULT_GOAL = help
 

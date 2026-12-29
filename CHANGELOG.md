@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
+### Added
+- [Dart] Add initial Dart implementation.
 
 ## [15.1.0] - 2026-11-15
 ### Added

@@ -22,6 +22,7 @@ Then build and run the tests for all implementations:
     cd java && mvn clean install
     cd ../javascript && npm install && npm test
     cd ../ruby && bundle && bundle exec rake
+    cd ../dart && dart pub get && dart test
 
 If all tests pass, commit your code and submit a pull request. Bonus points if you
 also update `CHANGELOG.md` and `README.md`.
