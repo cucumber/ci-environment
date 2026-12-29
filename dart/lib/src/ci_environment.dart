@@ -1,6 +1,6 @@
 /// A build on a continuous integration server.
 final class CiEnvironment {
-  /// Creates a CI build description.
+  /// Describes a build by its server [name] and build [url].
   const CiEnvironment({
     required this.name,
     required this.url,
@@ -31,7 +31,7 @@ final class CiEnvironment {
 
 /// The Git repository and revision used for a build.
 final class Git {
-  /// Creates a Git checkout description.
+  /// Describes the [revision] checked out from [remote].
   const Git({
     required this.remote,
     required this.revision,
