@@ -39,7 +39,7 @@ final class Git {
     this.tag,
   });
 
-  /// The remote URL without embedded credentials.
+  /// The Git remote URL.
   final String remote;
 
   /// The commit SHA.
