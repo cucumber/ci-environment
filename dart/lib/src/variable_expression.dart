@@ -13,7 +13,7 @@ String? evaluate(String? expression, Map<String, String> env) {
 
     result.write(expression.substring(start, variable.start));
     if (variable[2] case final pattern?) {
-      final match = RegExp(pattern).firstMatch(value);
+      final match = RegExp('^(?:$pattern)\$').firstMatch(value);
       if (match == null) return null;
       result.write(
         variable[3]!.replaceAllMapped(
