@@ -8,6 +8,8 @@ import 'package:cucumber_ci_environment/src/variable_expression.dart';
 /// Returns the first CI build identified by [env] or `null` if none matches.
 ///
 /// Pass [Platform.environment] to detect the current build.
+/// GitHub pull request detection reads the event file synchronously
+/// to find the head commit.
 CiEnvironment? detectCiEnvironment(Map<String, String> env) {
   for (final template in ciEnvironments) {
     final url = evaluate(template.url, env);
@@ -25,8 +27,8 @@ CiEnvironment? detectCiEnvironment(Map<String, String> env) {
 
 Git? _detectGit(CiEnvironment template, Map<String, String> env) {
   final git = template.git;
-  final remote = evaluate(git?.remote, env);
-  if (remote == null) return null;
+  final remote = evaluate(git?.remote, env)?.trim();
+  if (remote == null || remote.isEmpty) return null;
 
   final revision = _pullRequestHead(env) ?? evaluate(git?.revision, env);
   if (revision == null) return null;
